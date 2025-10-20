@@ -4,15 +4,16 @@ import { getAnalytics, Analytics } from 'firebase/analytics'
 /**
  * Firebase configuration object
  * Contains all necessary credentials for Firebase services
+ * Uses environment variables from .env file
  */
 const firebaseConfig = {
-  apiKey: 'AIzaSyBCYKTzjszlgtJ6ZPQcvRXwm_EF5YLZUXw',
-  authDomain: 'qatm5-landing-page.firebaseapp.com',
-  projectId: 'qatm5-landing-page',
-  storageBucket: 'qatm5-landing-page.firebasestorage.app',
-  messagingSenderId: '4358117791',
-  appId: '1:4358117791:web:2519e4d88ae86d6d1f45aa',
-  measurementId: 'G-HKZTRKHHBZ',
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 }
 
 /**

@@ -95,6 +95,11 @@ body {
   font-size: var(--font-size-base);
   color: var(--color-text-primary);
   background-color: var(--color-background);
+  background-image: url('/fillerImage.png');
+  background-size: 100% auto;
+  background-position: top center;
+  background-repeat: no-repeat;
+  overflow-x: hidden;
 }
 
 /* Typography */
@@ -171,9 +176,11 @@ code {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  padding-top: 10vh;
   text-align: center;
-  padding: var(--spacing-xl);
+  padding-left: var(--spacing-xl);
+  padding-right: var(--spacing-xl);
 }
 
 .header {

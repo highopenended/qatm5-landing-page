@@ -70,6 +70,42 @@ Preview the production build locally.
 npm run lint
 ```
 
+## Deployment
+
+### Deploy to Firebase Hosting
+
+```bash
+npm run deploy
+```
+
+Or manually:
+
+```bash
+npm run build
+firebase deploy --only hosting
+```
+
+### First-Time Setup
+
+If you haven't deployed before:
+
+1. Install Firebase CLI globally:
+```bash
+npm install -g firebase-tools
+```
+
+2. Login to Firebase:
+```bash
+firebase login
+```
+
+3. Deploy:
+```bash
+npm run deploy
+```
+
+Your site will be live at: `https://qatm5-landing-page.web.app`
+
 ## Firebase Configuration
 
 Firebase is configured in `src/config/firebase.ts` with Analytics enabled by default.
