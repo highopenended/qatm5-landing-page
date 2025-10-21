@@ -49,10 +49,18 @@ function App() {
   return (
     <div className="app">
       <header className="header">
-        {/* <h1>5-QATM Landing Page</h1>
-        <p>Vite + React + TypeScript + Firebase</p> */}
+        <div className="header-container">
+          <div className="logo">
+            <h1>5-QATM</h1>
+          </div>
+          <nav className="nav-menu">
+            <button className="nav-button" data-section="home">Home</button>
+            <button className="nav-button" data-section="about">About</button>
+            <button className="nav-button" data-section="services">Services</button>
+            <button className="nav-button" data-section="contact">Contact</button>
+          </nav>
+        </div>
         {isFirebaseInitialized && (
-          // <p className="status">✓ Firebase Connected</p>
           <p className="status"></p>
         )}
       </header>
